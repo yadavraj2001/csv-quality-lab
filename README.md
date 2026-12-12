@@ -2,6 +2,8 @@
 
 [Open the live demo](https://yadavraj2001.github.io/csv-quality-lab/)
 
+![CSV Quality Lab showing its fictional sample quality report](docs/csv-quality-lab.webp)
+
 CSV Quality Lab is a browser-based data quality workbench for checking a spreadsheet export **before** handing it to a dashboard or loading it into a database. Files stay in the browser; the app has no backend, analytics, external fonts, or API calls.
 
 ## Try it
